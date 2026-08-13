@@ -1,0 +1,18 @@
+# virtual environments
+venv/
+.venv/
+
+# python cache
+__pycache__/
+*.pyc
+
+# dataset & trained model (too large / user-specific -- keep folder structure only)
+data/dataset/*
+!data/dataset/.gitkeep
+data/dataset_quick/
+model/artifacts/*
+!model/artifacts/.gitkeep
+
+# editor/OS
+.vscode/
+.DS_Store
